@@ -2,6 +2,14 @@
 
 A lightweight SwiftUI photo grid app for iOS with memory/disk image caching, adaptive column layouts, infinite scroll pagination, and a zoomable detail viewer.
 
+## Screenshots & Demo
+
+| Grid View | Scrolled Feed |
+| :---: | :---: |
+| <img src="assets/grid-home.png" width="260" alt="Photo Grid Home" /> | <img src="assets/grid-scrolled.png" width="260" alt="Photo Grid Scrolled" /> |
+
+- **Screen Recording**: [Watch App Demo (MP4)](assets/demo.mp4)
+
 ## Features
 
 - **Adaptive Grid**: Switch between 2, 3, and 4 columns from the navigation bar.
